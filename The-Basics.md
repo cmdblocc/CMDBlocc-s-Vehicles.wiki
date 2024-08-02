@@ -26,10 +26,14 @@ In Survival Mode, they can be purchased from SalesVillagers, which spawn around 
 # Vehicle Lock Settings (Interact with the vehicle using Vehicle Keys):
 
 ## Unlocked 1 (Default) - Driver Only
+For driving solo without having to worry about unexpected guests. Tamed vehicles start in this state by default.
 
 ## Unlocked 2  - Driver and Passengers
+For riding with friends! Although beware, as virtually any entity can enter and drive your vehicle in this state.
 
-## Locked - No riders permitted. Vehicle must be unlocked in order to be maintained. Can be used to kick entities out of your vehicle.
+## Locked - No riders permitted. 
+For keeping your vehicle secure. You can lock your car to kick out any unwanted riders. Keep in mind that your vehicle must be unlocked
+in order to be maintained.
 
 
 # Care and Keeping of your Vehicle:
