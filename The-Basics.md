@@ -1,3 +1,5 @@
+Essential information you need to know to use the pack.
+
 # Basic Controls
 ## (Interact while holding Vehicle Keys) - Change Lock Setting
 Crucial feature that allows you to control who's in your car. Locking the vehicle removes all riders.
